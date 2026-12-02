@@ -1,8 +1,8 @@
 # Kebun Musim — Season Garden
 
-[![Rank](https://make.fun/badge/best-gardening-game-20261201-2200/kriptmwan/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Score](https://make.fun/badge/best-gardening-game-20261201-2200/kriptmwan/best-gardening-game-20261201-2200/score.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Wins](https://make.fun/badge/best-gardening-game-20261201-2200/kriptmwan/best-gardening-game-20261201-2200/wins.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/kriptmwan/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/kriptmwan/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
 
 A complete, original gardening game for the make.fun bounty
 **[Make the best gardening game](https://make.fun/bounty/best-gardening-game-20261201-2200)**.
